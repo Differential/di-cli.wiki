@@ -1,5 +1,5 @@
 Welcome to the di-cli wiki!
 
-## di set-modulus <option>
+## di set-modulus 
 
-Uses the information in the `~/.dirc` file to set the modulus environment.
+The command `di set-modulus <option>` uses the information in the `~/.dirc` file to set the modulus environment.
